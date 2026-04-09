@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+
+# Generated reports
+reports/
+
+# Local planning docs
+plans/
+
+# Environment files
+.env
+.env.*
+
+# Test and temp artifacts
+tmp/
+coverage/
+
+# macOS
+.DS_Store
